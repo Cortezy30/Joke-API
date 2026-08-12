@@ -19,7 +19,7 @@
         "ecr:UploadLayerPart",
         "ecr:CompleteLayerUpload"
       ],
-      "Resource": "arn:aws:ecr:REGION:ACCOUNT_ID:repository/joke-api"
+      "Resource": "arn:aws:ecr:us-east-1:684304643281:repository/joke-api"
     }
   ]
 }
